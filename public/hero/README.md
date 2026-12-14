@@ -1,0 +1,1 @@
+Place approved campaign and hero visuals here. The current hero is typography-led and does not depend on external image files.

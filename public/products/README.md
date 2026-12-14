@@ -1,0 +1,1 @@
+Place approved product photography and renders here. The current storefront uses CSS-generated clinical package visuals, so product cards have no missing-image dependencies. Update `src/config/products.js` if you add studio assets.
